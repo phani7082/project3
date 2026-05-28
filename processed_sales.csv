@@ -1,0 +1,5 @@
+product,sales,region,tax
+Laptop,50000.0,North,2500.0
+Keyboard,3000.0,East,150.0
+Monitor,15000.0,West,750.0
+Tablet,7000.0,South,350.0
